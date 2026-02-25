@@ -4,7 +4,7 @@
 
 **Project Title**:   sales project project Analysis  
 **Level**: Beginner  
-**Database**: ` sales project   db`
+**Database**: ` sales project db`
 
 This project is designed to demonstrate SQL skills and techniques typically used by data analysts to explore, clean, and analyze  sales project data. The project involves setting up a    sales project database, performing exploratory data analysis (EDA), and answering specific business questions through SQL queries. This project is ideal for those who are starting their journey in data analysis and want to build a solid foundation in SQL.
 
@@ -211,7 +211,7 @@ This project serves as a comprehensive introduction to SQL for data analysts, co
 3. **Run the Queries**: Use the SQL queries provided in the `analysis queries.sql` file to perform your analysis.
 4. **Explore and Modify**: Feel free to modify the queries to explore different aspects of the dataset or answer additional business questions.
 
-## Author – Smir Yousif Eisa
+## Author â€“ Smir Yousif Eisa
 
 This project is part of my portfolio, showcasing the SQL skills essential for data analyst roles. If you have any questions, feedback, or would like to collaborate, feel free to get in touch!
 
@@ -220,3 +220,4 @@ This project is part of my portfolio, showcasing the SQL skills essential for da
 www.linkedin.com/in/smir-yousif-a71a52355
 
 Thank you 
+
